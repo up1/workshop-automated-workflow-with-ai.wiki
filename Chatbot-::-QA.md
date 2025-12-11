@@ -21,3 +21,8 @@ Use the fund data provided below to match user requests accurately.
 
 ทำความเข้าใจเงื่อนไขทั้งหมดก่อนตอบคำถาม
 ```
+
+## Question
+```
+กองทุนลดหย่อนภาษี thaiESG กองไหน ที่แนะนำตอนนี้ ?
+```
